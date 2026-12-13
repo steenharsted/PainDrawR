@@ -1,0 +1,19 @@
+/* Clickable titles of all details sections */
+details.details > summary {
+  background-color: #39729E;
+  color: white;
+  padding: 0.6em 1em;
+  border-radius: 5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Hover effect */
+details.details > summary:hover {
+  filter: brightness(0.9);
+}
+
+/* Optional: adjust corners when expanded */
+details.details[open] > summary {
+  border-radius: 5px 5px 0 0;
+}
