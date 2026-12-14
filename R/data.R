@@ -113,10 +113,10 @@
 #' and the midpoint to the neighbouring turn is split into three bands by
 #' distance from the line: `spiral_near`, `spiral_mid` and `spiral_far`. The
 #' band boundaries are chosen so the three bands cover the same number of
-#' pixels, which makes their values directly comparable; the bands therefore
-#' have equal area, not equal width. `spiral_outside` is everything farther
-#' away, mainly the area beyond the outermost turn and the image corners.
-#' Together these five stencils cover every pixel exactly once.
+#' pixels, which makes their values directly comparable.`spiral_outside` is
+#' everything farther away, mainly the area beyond the outermost turn and
+#' the image corners. Together these five stencils cover every pixel exactly
+#' once.
 #'
 #' The cumulative stencils `spiral_within_near`, `spiral_within_mid` and
 #' `spiral_within_far` contain the line plus all bands up to and including
