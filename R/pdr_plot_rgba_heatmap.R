@@ -268,10 +268,24 @@ pdr_plot_rgba_heatmap <- function(
   # A pixel fully covered by one stroke has alpha ~= the stroke's .alpha, so a
   # threshold above half of that starts to eat into the strokes.
   if (".strokes" %in% names(.data)) {
-    stroke_alphas <- purrr::map(.data$.strokes, \(s) s$.alpha) |> unlist()
+    # After unnest_wider, .strokes is a list-column of tibbles, unless all
+    # drawings have identically-named stroke tibbles, in which case tidyr
+    # packs them into a single data-frame column. Extract .alpha from both.
+    stroke_alphas <- if (is.data.frame(.data$.strokes)) {
+      .data$.strokes$.alpha
+    } else {
+      purrr::map(
+        .data$.strokes,
+        \(s) if (is.null(s)) NA_real_ else s$.alpha
+      ) |>
+        unlist()
+    }
     if (length(stroke_alphas) > 0) {
       min_stroke_alpha <- min(stroke_alphas, na.rm = TRUE)
-      if (alpha_threshold > 0.5 * min_stroke_alpha) {
+      if (
+        !is.infinite(min_stroke_alpha) &&
+          alpha_threshold > 0.5 * min_stroke_alpha
+      ) {
         cli::cli_warn(c(
           "{.arg alpha_threshold} ({alpha_threshold}) is above half of the lowest stroke {.field .alpha} ({min_stroke_alpha}).",
           "!" = "Parts of actual strokes may be removed.",
