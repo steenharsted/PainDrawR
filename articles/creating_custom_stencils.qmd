@@ -76,6 +76,18 @@ When Inkscape has started, to prepare your canvas:
 :::: {.callout-tip collapse="true"}
 ### ..see how, in this video: Preparing the canvas
 ![Creating a new project canvas](videos/canvas_preparation.mp4)
+
+<iframe
+  title="Linux News"
+  width="560"
+  height="315"
+  src="https://tilvids.com/videos/embed/3MNnUmuYMav3hnCvxmS4SL"
+  style="border: 0;"
+  allow="fullscreen; autoplay; picture-in-picture; encrypted-media"
+  allowfullscreen>
+</iframe>
+
+
 ::::
 
 :::: {.callout-note collapse="true"}

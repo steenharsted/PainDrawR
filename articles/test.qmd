@@ -1,0 +1,16 @@
+---
+title: "PeerTube test"
+format:
+  html:
+    embed-resources: false
+---
+
+<iframe
+  title="Linux News"
+  width="560"
+  height="315"
+  src="https://tilvids.com/videos/embed/3MNnUmuYMav3hnCvxmS4SL"
+  style="border: 0;"
+  allow="fullscreen; autoplay; picture-in-picture; encrypted-media"
+  allowfullscreen>
+</iframe>
