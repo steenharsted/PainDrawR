@@ -75,18 +75,21 @@ When Inkscape has started, to prepare your canvas:
 
 :::: {.callout-tip collapse="true"}
 ### ..see how, in this video: Preparing the canvas
-![Creating a new project canvas](videos/canvas_preparation.mp4)
+<!-- ![Creating a new project canvas](videos/canvas_preparation.mp4) -->
 
+{{< video https://youtu.be/00n8_R_sH8g >}}
+
+<!--
 <iframe
-  title="Linux News"
-  width="560"
-  height="315"
-  src="https://tilvids.com/videos/embed/3MNnUmuYMav3hnCvxmS4SL"
+  title="Canvas preparation"
+  width="640"
+  height="480"
+  src="https://youtu.be/00n8_R_sH8g"
   style="border: 0;"
   allow="fullscreen; autoplay; picture-in-picture; encrypted-media"
   allowfullscreen>
 </iframe>
-
+-->
 
 ::::
 
@@ -119,7 +122,10 @@ When creating stencils it helps to _fill_ the resulting polygon with a color and
 
 :::: {.callout-tip collapse="true"}
 ### ..see how in this video: Creating your first stencil definition
-![Creating a path of straight line segments with the pen tool](videos/create_first_path.mp4)
+<!-- ![Creating a path of straight line segments with the pen tool](videos/create_first_path.mp4) -->
+
+{{< video https://youtu.be/XDxY5YlO_ak >}}
+
 ::::
 
 
@@ -139,7 +145,10 @@ We will probably want to adjust to a better fit:
 
 :::: {.callout-tip collapse="true"}
 ### ..see how in this video: Adjusting the stencil definition
-![Adjusting the stencil path](videos/adjust_path.mp4)
+<!-- ![Adjusting the stencil path](videos/adjust_path.mp4) -->
+
+{{< video https://youtu.be/CCs0OT6AN5E >}}
+
 ::::
 
 :::: {.callout-important collapse="true"}
@@ -148,7 +157,9 @@ We will probably want to adjust to a better fit:
 When deleting nodes, adjacent nodes will be converted from _cusp/corner nodes_ to _simple nodes_ with bezier handles -- convert these back into cusp/corner nodes by selecting the nodes and twice clicking 'corner node'  ![](images/node-type-cusp-symbolic.svg).
 
 
-![..see how in this video: Deleting nodes](videos/note_when_deleting_nodes.mp4)
+<!-- ![..see how in this video: Deleting nodes](videos/note_when_deleting_nodes.mp4) -->
+
+{{< video https://youtu.be/j5bFP2_0CZY >}}
 
 ::::
 
@@ -167,7 +178,10 @@ We now have all we need to create a stencil for the distal end of the right thum
 
 :::: {.callout-tip collapse="true"}
 ### ..see how in this video: Exporting the stencil definition
-![Exporting the stencil path](videos/export_path_as_stencil.mp4)
+<!-- ![Exporting the stencil path](videos/export_path_as_stencil.mp4) -->
+
+{{< video https://youtu.be/zPP3neWWTCY >}}
+
 ::::
 
 :::
@@ -184,7 +198,10 @@ To use the exported PNG file as a stencil in R:
 
 :::: {.callout-tip collapse="true"}
 ### ..see how in this video: Importing the stencil definition
-![Importing the PNG as a stencil](videos/import_stencil.mp4)
+<!-- ![Importing the PNG as a stencil](videos/import_stencil.mp4) -->
+
+ {{< video https://youtu.be/RuQedLh6bDQ >}}
+
 ::::
 
 :::
@@ -201,7 +218,10 @@ You do not need to approximate curves in the background image with multiple stra
 
 :::: {.callout-tip collapse="true"}
 ### ..see how in this video: Bezier curves and mirroring
-![Bezier curves and mirroring](videos/beziers_and_mirror_copies.mp4)
+<!-- ![Bezier curves and mirroring](videos/beziers_and_mirror_copies.mp4) -->
+
+{{< video https://youtu.be/G0rrF_aZPv8 >}}
+
 ::::
 
 :::
@@ -214,7 +234,10 @@ Make use of Inkscape's powerful bitmap tracing algorithms to create paths for yo
 
 :::: {.callout-tip collapse="true"}
 ### ..see how in this video: Bitmap tracing
-![Bitmap tracing](videos/tracing.mp4)
+<!-- ![Bitmap tracing](videos/tracing.mp4) -->
+
+{{< video https://youtu.be/6s6sSucscss >}}
+
 ::::
 
 :::
